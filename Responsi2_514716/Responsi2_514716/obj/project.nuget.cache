@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "o4NVnQtQCYLiES8P/1U1Im7fU06mHMG04WooAyq+8vyMSiu06ckzlqLEgJRG3QuYl8g8vbFdt0isTRmxcigLJQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Joecelyn Aurora M\\source\\repos\\Responsi2_514716\\Responsi2_514716\\Responsi2_514716.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Joecelyn Aurora M\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Joecelyn Aurora M\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Joecelyn Aurora M\\.nuget\\packages\\npgsql\\10.0.0\\npgsql.10.0.0.nupkg.sha512",
+    "C:\\Users\\Joecelyn Aurora M\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.11\\system.diagnostics.diagnosticsource.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,7 @@
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.csproj.AssemblyReference.cache
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.Form1.resources
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.csproj.GenerateResource.cache
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.AssemblyInfoInputs.cache
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.AssemblyInfo.cs
+C:\Users\Joecelyn Aurora M\source\repos\Responsi2_514716\Responsi2_514716\obj\Debug\net8.0-windows\Responsi2_514716.csproj.CoreCompileInputs.cache
